@@ -14,8 +14,8 @@ describe("Lakay hybrid Gemini orchestration", () => {
     expect(env).toContain("geminiInitialModel");
     expect(env).toContain("geminiFollowupModel");
     expect(planning).toContain("invokeLakayProvider");
-    expect(provider).toContain('const premiumWork = ["planning", "build_initial"].includes(policy.task)');
-    expect(provider).toContain('geminiRoute: premiumWork ? "pro" as const : "followup" as const');
+    expect(provider).toContain('geminiRoute: "followup" as const');
+    expect(provider).toContain("Temporary test mode");
     expect(generation).toContain('const task = existingFiles?.length ? "build_followup" as const : "build_initial" as const');
   });
 

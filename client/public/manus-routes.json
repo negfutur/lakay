@@ -1,0 +1,21 @@
+{
+  "routes": [
+    { "path": "/", "title": "Accueil" },
+    { "path": "/login", "title": "Connexion" },
+    { "path": "/dashboard", "title": "Tableau de bord" },
+    { "path": "/build", "title": "Constructeur" },
+    { "path": "/plans", "title": "Crédits" },
+    { "path": "/settings/password", "title": "Mot de passe" },
+    { "path": "/settings", "title": "Paramètres" },
+    { "path": "/admin", "title": "Administration" },
+    { "path": "/projects/new", "title": "Nouveau projet" },
+    { "path": "/projects/:projectId/domains", "title": "Domaine" },
+    { "path": "/projects/:projectId/publish/mobile", "title": "Publication mobile" },
+    { "path": "/projects/:projectId/publish/web", "title": "Publication web" },
+    { "path": "/projects/:projectId/publish/desktop", "title": "Publication desktop" },
+    { "path": "/projects/:projectId/publish", "title": "Centre de publication" },
+    { "path": "/projects/:projectId/build", "title": "Workspace" },
+    { "path": "/projects/:projectId/brief", "title": "Brief du projet" },
+    { "path": "/projects/:projectId", "title": "Projet" }
+  ]
+}
